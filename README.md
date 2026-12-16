@@ -78,7 +78,7 @@ AI 如何理解人的情境、意图与长期需求，并在合适的时机主�
 | :--- | :--- | :--- |
 | **小红书 · Xiaohongshu** | AI-Native 产品实习生<br>C 端 AI 创新产品、生成策略与效果评测、Agent 工作流 | 2026.06 – 10 |
 | **字节跳动 · ByteDance** | AI 产品经理实习生<br>Agent 产品设计、意图识别、RAG、行动策略与评测体系 | 2026.01 – 06 |
-| **同济 × 腾讯云 · Learn Buddy** | AI 产品组核心成员<br>多智能体平台、模型策略优化与垂类 Benchmark 建设 | 2025.09 – 12 |
+| **同济 × 腾讯云 · TT DesignX** | 核心成员<br>多智能体平台、模型策略优化与垂类 Benchmark 建设 | 2025.09 – 12 |
 
 ### Research & Product Interests
 
